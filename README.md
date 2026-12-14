@@ -1,13 +1,12 @@
 <div align="center">
 
-<img src="AgriSense-Main/public/agrisense-logo.png" alt="AgriSense" width="160" height="160">
+<img src="StockSense-Main/public/stocksense-logo.png" alt="StockSense" width="160" height="160">
 
-# 🌾 AgriSense
+# 🐄 StockSense
 
-### De-Risking Green Agricultural Credit — from orbit.
+### De-Risking Global Livestock Credit — from orbit.
 
-**Satellite telemetry, soil science, and climate analytics turned into pre-sanction credit intelligence for green lending.**
-
+**Satellite telemetry, 5-layer herd fusion, and climate analytics turned into pre-sanction credit intelligence for livestock finance.**
 
 [![Road to DevFest Karachi 2026](https://img.shields.io/badge/Road_to_DevFest-Karachi_2026-4285F4?style=for-the-badge&logo=google&logoColor=white&labelColor=202124)](https://gdg.community.dev/events/details/google-gdg-kolachi-presents-road-to-devfest-karachi-2026-buildathon-03-students/)
 
@@ -16,7 +15,7 @@
 [![Build Secure Scale](https://img.shields.io/badge/Theme-Build_·_Secure_·_Scale-FBBC04?style=for-the-badge&labelColor=202124)](https://gdgkolachi.com/)
 
 [![AI for Green Finance](https://img.shields.io/badge/AI_for_Green_Finance-Green_FinTech-A8E063?style=for-the-badge&labelColor=1C2A24)](#-gdg-devfest-kolachi-in-pakistan-karachi)
-[![License: MIT](https://img.shields.io/badge/License-MIT-6FC78F?style=for-the-badge&labelColor=1C2A24)](AgriSense-Main/LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-6FC78F?style=for-the-badge&labelColor=1C2A24)](StockSense-Main/LICENSE)
 
 <br>
 
@@ -28,12 +27,13 @@
 [![Mapbox](https://img.shields.io/badge/Mapbox_GL-000000?style=flat-square&logo=mapbox&logoColor=white)](https://www.mapbox.com)
 [![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black)](https://supabase.com)
 [![Google Earth Engine](https://img.shields.io/badge/Earth_Engine-4285F4?style=flat-square&logo=googleearth&logoColor=white)](https://earthengine.google.com)
-[![Gemini](https://img.shields.io/badge/Gemini_2.5_Pro-1A73E8?style=flat-square&logo=google&logoColor=white)](https://deepmind.google/technologies/gemini)
+[![Groq](https://img.shields.io/badge/Groq-Llama_3.3_70B-F55036?style=flat-square&logo=meta&logoColor=white)](https://groq.com)
+[![FAO GLW4](https://img.shields.io/badge/FAO_GLW4-1km_Baseline-6FC78F?style=flat-square&labelColor=1C2A24)](https://www.fao.org/livestock-systems/global-distributions/en/)
 [![Sentinel-2](https://img.shields.io/badge/Sentinel--2_10m-6FC78F?style=flat-square&labelColor=1C2A24)](https://sentinels.copernicus.eu)
 
 <br>
 
-> 💡 **One idea:** *A bank should be able to draw a farm on a map and get a de-risked, audit-ready green loan decision in under three minutes.*
+> 💡 **One idea:** *A bank should be able to draw a livestock farm or shed on a map anywhere on Earth and get a de-risked, audit-ready herd-loan decision in under three minutes.*
 
 </div>
 
@@ -41,38 +41,40 @@
 
 ## 🎯 The Core Question
 
-> **How can AI make climate-finance systems smarter and more predictive?**
+> **How can AI make climate-finance systems smarter and more predictive for livestock — the backbone of rural economies?**
 
-Pakistan's lenders are under a **regulatory mandate** to scale green agricultural credit — yet they have **no field-level data** to underwrite it. AgriSense closes that gap.
+Livestock contributes **40–60% of agricultural GDP** in developing economies and supports over **1.3 billion people** globally. Yet lenders have **no standardized, field-level data** to underwrite smallholder or commercial herds. StockSense closes that gap.
 
-It converts a single field polygon into the objective telemetry a credit officer needs before sanctioning a green loan:
+It converts a single farm polygon into the objective telemetry a credit officer needs before sanctioning a livestock loan:
 
-| Question a lender must answer pre-sanction | AgriSense answers it with |
+| Question a lender must answer pre-sanction | StockSense answers it with |
 |---|---|
-| 🌱 Is this land suited for the proposed crop? | Deterministic agronomy engine vs. soil, climate, land cover |
-| 💧 Will this loan worsen water stress? | Historical water balance + evapotranspiration |
-| 📈 What is the projected financial yield? | Telemetry-backed revenue & water-savings model |
-| ⚠️ What is the climate risk over the loan tenure? | Multi-year NDVI baseline + climate shock signals |
-| 📋 Does it meet SBP green-finance rules? | Automated Pakistan Green Taxonomy alignment |
+| 🐄 How many animals are actually on this farm? | 5-layer fusion of FAO GLW4 baseline, national ID registries, VHR satellite counting, shed capacity, and milk records |
+| 🌿 Is feed/fodder secure and climate-resilient? | Multi-year Sentinel-2 NDVI + rainfall + irrigation/water proxy |
+| 🌡️ Will heat stress or floods wipe out milk yield? | Land Surface Temperature (LST) + Thermal Humidity Index (THI) + CHIRPS flood zones |
+| 📈 Is the farm’s cash-flow enough to repay the loan? | Milk volume → herd-size proxy + species yield curves + alternative credit history |
+| 🏚️ Can the shed/barn physically support the herd? | Rooftop/footprint segmentation + space-per-animal capacity upper bound |
+| 📋 Is this a legitimate climate-smart/green loan? | Automated alignment with global green taxonomies & climate-risk frameworks |
 
 ---
 
-## 🌍 The Problem — An Information Asymmetry in Green Lending
+## 🌍 The Problem — A Global Information Asymmetry in Livestock Lending
 
-Pakistan sits at the sharp end of climate risk — ranked among the **most climate-vulnerable nations on Earth**, swinging between multi-year droughts and catastrophic monsoon floods. These shocks transmit straight into the **financial system** as surging Non-Performing Loans across agricultural portfolios.
+Livestock is one of the most climate-exposed assets on Earth. Heatwaves, droughts, and floods kill animals and collapse milk yields — transmitting straight into the financial system as surging Non-Performing Loans (NPLs).
 
-- 💸 **Lenders must grow green credit, blindfolded.** Regulators push for expanded green agricultural portfolios, but credit officers have no empirical, field-level pre-sanction data.
-- 🧾 **Underwriting is manual, slow, and unverifiable.** Site visits cost PKR 5,000–15,000 each and take **14–21 days** — with zero post-disbursement telemetry.
-- 🌊 **Climate shocks are correlated.** When drought or flood hits a cluster, whole borrower groups default together — social-collateral models collapse.
-- 🛰️ **The data exists — but not where lenders can use it.** NDVI, soil chemistry, and climate history live in scientist-grade tools, not in a loan-origination system.
+- 💸 **Lenders must grow rural/livestock credit, blindfolded.** In Pakistan alone, the livestock financing gap is **PKR 4.0 trillion (50% unmet)**; sector NPLs have reached **8.7%–11.5%**. Globally, 500M+ smallholder livestock keepers lack formal credit histories.
+- 🧾 **Underwriting is manual, slow, and unverifiable.** Bank officers must physically visit farms, count animals, check ear tags, and inspect sheds — costing **PKR 5,000–15,000 per visit** and taking **14–21 days**, with zero post-disbursement telemetry.
+- 🐂 **Collateral is broken for smallholders.** Traditional banks demand **land mortgage** or **physical animal hypothecation via ear tags**. A smallholder with 5 cows has neither formal land title nor individual animal tracking.
+- 🌊 **Climate shocks are correlated.** A heatwave or flood wipes out an entire cluster of borrowers together — social-collateral models collapse.
+- 🛰️ **The data exists — but not where lenders can use it.** National registries, milk-cooperative ledgers, IoT collars, and satellite imagery live in fragmented silos, not inside a loan-origination system.
 
-> Without automated pre-sanction telemetry, financial institutions cannot scale green lending without absorbing unquantified default risk.
+> Without automated pre-sanction telemetry, financial institutions cannot scale livestock lending without absorbing unquantified default risk.
 
 ---
 
-## 💡 The Solution — Satellite-Powered Credit Intelligence
+## 💡 The Solution — Satellite + Data-Fusion Credit Intelligence
 
-**AgriSense is an automated, satellite-powered credit intelligence engine.** A credit officer or field agent draws the applicant's farm polygon on a mobile device; within seconds the platform returns a **green-loan suitability package**.
+**StockSense is a globally scalable, automated livestock underwriting engine.** A credit officer or field agent draws the farm/shed polygon on a satellite map; within seconds the platform fuses **space, state, and supply-chain signals** to return a **livestock-loan suitability package**.
 
 <table>
 <tr>
@@ -80,27 +82,30 @@ Pakistan sits at the sharp end of climate risk — ranked among the **most clima
 
 ### 🛰️ What it does
 
-- 🗺️ Draw the farm polygon on a live satellite map
-- 🌿 Read multi-year vegetation health (Sentinel-2 NDVI)
-- 🪱 Profile soil — pH, organic carbon, nitrogen, CEC, texture, water retention
-- 🌦️ Rebuild the season — rainfall, temperature, ET₀, air quality
-- 🏞️ Classify land use + score agronomic suitability
-- 🧠 Score **171 crop profiles** with a deterministic rules engine
-- 🤖 Let Gemini 2.5 Pro plan only *after* rules decide what is sensible
-- 📄 Export an audit-ready field plan as a PDF
+- 🗺️ Draw the farm/shed polygon on a live global satellite map
+- 🐄 Fuse **5 layers of herd count**: FAO GLW4 + national traceability registries + VHR satellite counting + shed capacity + milk records/IoT
+- 🌿 Verify fodder security with Sentinel-2 NDVI (grazing & feed biomass)
+- 🌡️ Quantify heat stress via Land Surface Temperature & Thermal Humidity Index
+- 🌊 Assess climate exposure with CHIRPS flood zones + SRTM elevation + water bodies
+- 🏚️ Verify shed/barn capacity with footprint segmentation & space standards
+- 🥛 Calculate repayment capacity via milk-volume proxies & vet records
+- 🧠 Score **150+ livestock/dairy profiles** with a deterministic rules engine
+- 🤖 Let **Groq (`llama-3.3-70b-versatile`)** plan only *after* rules decide what is plausible
+- 📄 Export an audit-ready credit pack as a PDF
 
 </td>
 <td width="50%">
 
 ### 🏆 Why it wins this track
 
-- 🎯 **Financial target system** — every output is a credit metric
-- ⚡ **Under 3 minutes** vs. 14–21 days manual underwriting
-- 🔍 **Explainable by design** — rules first, AI second
-- 🛡️ **Audit-ready** — maps to SBP ESRM & Green Taxonomy
-- 📉 **Directly lowers Expected Loss** (PD & LGD)
-- 🌐 **Global coverage** — works anywhere on Earth
-- 📱 **Mobile-first** — built for the field agent, not the desk
+- 🎯 **Financial target system** — every output is a credit metric (herd count, yield, PD, LGD)
+- ⚡ **Under 3 minutes** vs. 14–21 days manual field underwriting
+- 🔍 **Explainable by design** — deterministic fusion first, AI narration second
+- 🛡️ **Audit-ready** — maps to climate-risk frameworks & green taxonomies
+- 📉 **Directly lowers Expected Loss** (PD × LGD × EAD)
+- 🌐 **Global coverage** — works anywhere on Earth (not country-locked)
+- 📱 **Mobile-first** — built for field agents and smallholder cooperatives, not just head-office analysts
+- 🐄 **Replaces animal/land collateral with verifiable data collateral**
 
 </td>
 </tr>
@@ -110,16 +115,16 @@ Pakistan sits at the sharp end of climate risk — ranked among the **most clima
 
 ## ⚙️ The Dual Engine — Explainable AI for Credit Decisions
 
-A credit decision cannot be a hallucination. AgriSense separates **deterministic reasoning** from **generative explanation** — the AI is only allowed to speak once the agronomy rules have approved what is sensible.
+A credit decision cannot be a hallucination. StockSense separates **deterministic fusion & rules** from **generative explanation** — the AI is only allowed to speak once the livestock rules have approved what is sensible.
 
 ```mermaid
 flowchart LR
-    A["🛰️ Field signals<br/>NDVI · soil · climate · land cover"]
-    B["🧠 Tier 1 — Deterministic<br/>Agronomy Rules Engine<br/>171 crop profiles scored"]
-    C["✅ Valid crop set<br/>(edge cases rejected)"]
-    D["🤖 Tier 2 — Generative<br/>Gemini 2.5 Pro<br/>zones · rotation · calendar · tips"]
-    E["🛡️ Guardrails re-check<br/>reject out-of-set advice"]
-    F["📊 Credit intelligence package<br/>suitability · yield · water · risk"]
+    A["🛰️ Multi-layer signals<br/>GLW4 · VHR · IDs · milk records · IoT · NDVI · LST · CHIRPS"]
+    B["🧠 Tier 1 — Deterministic<br/>Herd Fusion + Livestock Rules Engine<br/>150+ profiles scored"]
+    C["✅ Approved herd & risk set<br/>(edge cases & mismatches rejected)"]
+    D["🤖 Tier 2 — Generative<br/>Groq Llama 3.3 70B<br/>herd plan · climate flags · covenants · tips"]
+    E["🛡️ Guardrails re-check<br/>reject invented counts or species"]
+    F["📊 Credit intelligence package<br/>herd count · milk proxy · climate risk · grade"]
 
     A --> B --> C --> D --> E --> F
 
@@ -129,340 +134,243 @@ flowchart LR
     style D fill:#D9B84C,stroke:#1C2A24,color:#1C2A24
     style E fill:#A8E063,stroke:#1C2A24,color:#1C2A24
     style F fill:#6FC78F,stroke:#1C2A24,color:#1C2A24
-```
+Engine	Job	Why a lender cares
+🧠 Rules first	Fuses 5 herd-count layers & scores 150+ livestock profiles against fodder, water, heat, shed capacity, market & vet access	Fast, explainable, hard to fool — no black box in underwriting
+🤖 AI second	Groq (llama-3.3-70b-versatile) turns approved candidates into herd plan, climate flags, covenants & field tips	Human-readable planning a credit officer can act on
+🛡️ Guardrails always	Rejects wrong species, impossible stocking density, invented counts, or contradictory advice	Trust is a product feature in financial decisioning
+The wow factor isn't "we used AI." It's AI that must pass livestock physics and credit rules before it is allowed to speak.
 
-| Engine | Job | Why a lender cares |
-|:------:|-----|--------------------|
-| 🧠 **Rules first** | Scores 171 crop profiles against soil, climate, water, land use, terrain | Fast, explainable, hard to fool — no black box in underwriting |
-| 🤖 **AI second** | Gemini 2.5 Pro turns approved candidates into zones, rotation, calendar, tips | Human-readable planning a credit officer can act on |
-| 🛡️ **Guardrails always** | Rejects wrong crop / wrong climate / altitude / land cover | Trust is a product feature in financial decisioning |
+🏗️ System Architecture
 
-> **The wow factor isn't "we used AI."** It's AI that must pass agronomy before it is allowed to speak.
 
----
 
-## 🏗️ System Architecture
 
-```mermaid
-flowchart TD
-    U["👨‍💼 Credit Officer /<br/>Field Agent"] --> FE
 
-    subgraph FE["🖥️ Frontend — React 18 + TypeScript"]
-        MAP["🗺️ Mapbox GL<br/>satellite map + polygon drawing"]
-        UI["📊 Credit Dashboard<br/>Recharts · Tailwind · shadcn"]
-        LOCAL["🧠 Local Agronomy Engine<br/>171 crop profiles"]
-    end
 
-    FE --> SB
 
-    subgraph SB["⚡ Supabase Edge Functions — Deno (11 functions)"]
-        A1["analyze-field"]
-        A2["gee-analytics"]
-        A3["ndvi-timeseries"]
-        A4["soil-data"]
-        A5["crop-planning"]
-        A6["gee-ndvi-tiles"]
-        A7["gee-tile-proxy"]
-        A8["mapbox-geocode"]
-        A9["guess-crop"]
-        A10["get-mapbox-token"]
-        A11["keepalive"]
-    end
 
-    SB --> EXT
 
-    subgraph EXT["🌐 Earth Observation · Science · AI"]
-        GEE["🛰️ Google Earth Engine<br/>Sentinel-2 · WorldCover · SRTM · CHIRPS"]
-        GM["🤖 Gemini 2.5 Pro<br/>guarded crop planner"]
-        OM["🌦️ Open-Meteo<br/>weather + air quality"]
-        SG["🪱 ISRIC SoilGrids<br/>soil @ 250m"]
-        MB["📍 Mapbox<br/>geocoding + tiles"]
-    end
 
-    A5 --> GM
-    A2 --> GEE
-    A3 --> GEE
-    A6 --> GEE
-    A7 --> GEE
-    A4 --> SG
-    A8 --> MB
-    A10 --> MB
-    UI --> OM
 
-    style U fill:#E8F5E9,stroke:#6FC78F,color:#1C2A24
-    style FE fill:#F1F8E9,stroke:#A8E063,color:#1C2A24
-    style SB fill:#E8F5E9,stroke:#6FC78F,color:#1C2A24
-    style EXT fill:#F9FBE7,stroke:#A8E063,color:#1C2A24
-```
 
-### 🔄 From field polygon to credit decision
 
-```mermaid
-sequenceDiagram
-    autonumber
-    actor O as 👨‍💼 Credit Officer
-    participant M as 🗺️ AgriSense Map
-    participant E as ⚡ Edge Functions
-    participant G as 🛰️ GEE / SoilGrids / Open-Meteo
-    participant R as 🧠 Rules + 🤖 Gemini
-    participant P as 📊 Credit Package
 
-    O->>M: Draw applicant's farm polygon
-    M->>E: Send coordinates
-    E->>G: NDVI + land use + soil + climate
-    G-->>E: Objective field telemetry
-    E->>R: Score 171 crop profiles
-    R->>R: Tier 1 rules → Tier 2 guarded plan
-    R-->>P: Suitability + yield + water + risk
-    P-->>O: Audit-ready green-loan decision + PDF
-```
 
----
 
-## 📸 Demo — One Real Field
 
-> A walkthrough on a **9.1-acre wheat farm in Lahore, Pakistan.**
 
-<table>
-<tr>
-<td width="50%"><img src="AgriSense-Main/public/Screenshot%202026-08-23%201.56.02%20AM.png" alt="Draw the field"></td>
-<td width="50%"><img src="AgriSense-Main/public/Screenshot%202026-08-22%203.12.58%20PM.png" alt="Climate analytics"></td>
-</tr>
-<tr>
-<td align="center"><b>🖊️ Draw the field</b><br>One polygon. That's all it takes.</td>
-<td align="center"><b>🌦️ Climate history, instantly</b><br>Rain, temperature, evapotranspiration — a full year.</td>
-</tr>
-<tr>
-<td width="50%"><img src="AgriSense-Main/public/Screenshot%202026-08-23%201.56.12%20AM.png" alt="Analytics dashboard"></td>
-<td width="50%"><img src="AgriSense-Main/public/Screenshot%202026-08-22%203.13.11%20PM.png" alt="AI crop plan on map"></td>
-</tr>
-<tr>
-<td align="center"><b>📊 Full analytics dashboard</b><br>NDVI, land use, suitability, air & water quality.</td>
-<td align="center"><b>🤖 Guarded crop plan, on the map</b><br>Every dot is a plant — placed by rules, explained by AI.</td>
-</tr>
-<tr>
-<td width="50%"><img src="AgriSense-Main/public/Screenshot%202026-08-23%201.57.09%20AM.png" alt="Zone allocation"></td>
-<td width="50%"><img src="AgriSense-Main/public/Screenshot%202026-08-23%201.57.17%20AM.png" alt="Crop calendar"></td>
-</tr>
-<tr>
-<td align="center"><b>🥧 Zone allocation + impact</b><br>Wheat 35% · Walnut 33% · Maize 32% → 26% water saved, +24% revenue.</td>
-<td align="center"><b>📅 3-season calendar + tips</b><br>Spring, summer, autumn/winter — planned with expert advice.</td>
-</tr>
-</table>
 
----
 
-## 💰 Financial Impact — De-Risked Underwriting
 
-Credit risk is quantified through the **Expected Loss** formula:
 
-```
+
+🔄 From farm polygon to credit decision
+📸 Demo — One Real Herd
+A walkthrough on a 9.1-acre mixed dairy farm in Sheikhupura, Pakistan — works identically for São Paulo, Nairobi, or New South Wales.
+
+<table> <tr> <td width="50%"><img src="StockSense-Main/public/Screenshot%20draw-farm.png" alt="Draw the farm"></td> <td width="50%"><img src="StockSense-Main/public/Screenshot%20climate.png" alt="Climate analytics"></td> </tr> <tr> <td align="center"><b>🖊️ Draw the farm</b><br>One polygon. Save modal opens. That's all it takes.</td> <td align="center"><b>🌦️ Herd environment, instantly</b><br>Rainfall, temperature range, THI heat stress, air quality — full year.</td> </tr> <tr> <td width="50%"><img src="StockSense-Main/public/Screenshot%20analytics.png" alt="Analytics dashboard"></td> <td width="50%"><img src="StockSense-Main/public/Screenshot%20herd-map.png" alt="Herd plan on map"></td> </tr> <tr> <td align="center"><b>📊 Full analytics dashboard</b><br>AQI, PM2.5, fodder NDVI, moisture, temp, rain + Herd Suitability radar.</td> <td align="center"><b>🐄 Realistic herd plan, on the map</b><br>Pens, sheds, water troughs, cattle/buffalo/goats silhouettes — placed by rules.</td> </tr> <tr> <td width="50%"><img src="StockSense-Main/public/Screenshot%20pen-allocation.png" alt="Pen allocation"></td> <td width="50%"><img src="StockSense-Main/public/Screenshot%20calendar.png" alt="Herd calendar"></td> </tr> <tr> <td align="center"><b>🥧 Pen & species allocation + impact</b><br>Dairy cattle 45% · Buffalo 35% · Goats/sheep 20% → −12% mortality risk, +18% milk yield.</td> <td align="center"><b>📅 Herd & feed calendar + tips</b><br>Breeding, vaccination, fodder harvest, heat-stress management, milk collection.</td> </tr> </table>
+💰 Financial Impact — De-Risked Underwriting
+Credit risk is quantified through the Expected Loss formula:
+
+text
 EL = PD × LGD × EAD
-```
+📉 Lowers PD — satellite fodder/water/heat data + milk records verify real herd productivity and repayment capacity.
 
-- 📉 **Lowers PD** — replacing unsuited monoculture with agronomy-matched crops raises projected net farm revenue by **+24%**, strengthening repayment capacity.
-- 💧 **Lowers PD further** — a **26%** cut in water use lowers pumping energy costs, preserving farmer liquidity through dry spells.
-- 🛡️ **Lowers LGD** — verifiable satellite asset proof enables early intervention (NDVI alerts) before total crop failure.
+🐄 Lowers PD further — accurate 5-layer herd count prevents over-lending and under-insuring.
 
-### Manual vs. Telemetry-Backed Underwriting
+🛡️ Lowers LGD — continuous monitoring + insurance linkage enables early intervention before total animal loss.
 
-| Underwriting metric | 🧾 Traditional | 🛰️ AgriSense | 📈 Portfolio impact |
-|---|---|---|---|
-| Pre-sanction processing time | 14–21 days | **< 3 minutes** | ~98% faster origination |
-| Field verification cost | PKR 5,000–15,000 / visit | Near-zero marginal cost | Lower operating expenditure |
-| Environmental risk assessment | Subjective self-reporting | **Objective telemetry** | SBP ESRM ESDD compliant |
-| Climate-shock resilience | High, unmonitored | Predictive stress alerts | Lower Portfolio-at-Risk |
-| Regulatory alignment | Manual reporting | **Automated Taxonomy mapping** | Audit-ready |
-| Expected Loss (EL) | Unmitigated baseline | De-risked baseline | Stronger Capital Adequacy |
+⚡ Cuts origination cost — physical visits become near-zero marginal cost after origination.
 
----
+Manual vs. Telemetry-Backed Livestock Underwriting
+Underwriting metric	🧾 Traditional	🐄 StockSense	📈 Portfolio impact
+Pre-sanction processing time	14–21 days	< 3 minutes	~98% faster origination
+Field verification cost	PKR 5,000–15,000 / visit	Near-zero marginal cost	Lower operating expenditure
+Animal count verification	Manual eye-count / ear-tag check	5-layer data fusion	Fraud & over-reporting reduction
+Climate risk assessment	Subjective self-reporting	LST + CHIRPS + NDVI + THI	Lower Portfolio-at-Risk
+Collateral requirement	Land mortgage / animal hypothecation	Data collateral	Financial inclusion
+Regulatory alignment	Manual reporting	Automated taxonomy & climate mapping	Audit-ready
+Expected Loss (EL)	Unmitigated baseline	De-risked baseline	Stronger Capital Adequacy
+📋 Regulatory & Market Alignment — Built for Global + Green-Finance Mandates
+StockSense is engineered to plug into global standards and national green-finance directives without being locked to a single country:
 
-## 📋 Regulatory Alignment — Built for Pakistan's Green-Finance Mandate
+Framework / Directive	What it requires / offers	How StockSense delivers
+🌍 FAO GLW4	Global 1 km gridded livestock baseline	Day-one global coverage anywhere on Earth
+🆔 LITS / ICAR ADE	Open, sovereign animal traceability APIs	One adapter across multiple national registries
+🟢 Green Banking / Sustainable Finance Guidelines	Environmental & climate risk in credit underwriting	Telemetry-based pre-sanction assessment
+🧾 ESRM / ESDD Frameworks	Quantitative risk ratings & due diligence	Automated farm-level risk scoring
+🌿 Green Taxonomies (EU / National / Pakistan PGT)	Science-based classification, anti-greenwashing	Objective fodder, climate & stocking classification
+🌡️ Climate Risk Management & Stress Testing	Physical & transition risk scenarios	Farm-level heat, flood & drought exposure signals
+🛡️ Livestock Insurance & First-Loss Schemes	Risk cover for borrowers (e.g., Pakistan LISB / Risk Coverage, Africa index insurance)	Better underwriting + lower LGD + insurance linkage
+✨ Core Capabilities
+🛰️ Global Satellite Farm Mapping
+Interactive Mapbox GL satellite map with polygon drawing — works anywhere on Earth
 
-AgriSense is engineered against the **State Bank of Pakistan's** sustainable-finance directives:
+Global geocoding search + currency selector (no Pakistan-only lock-in)
 
-| Directive | What it requires | How AgriSense delivers |
-|---|---|---|
-| 🟢 **Green Banking Guidelines** | Environmental risk in credit underwriting | Telemetry-based pre-sanction assessment |
-| 🧾 **ESRM Implementation Manual** | Quantitative environmental risk ratings | Automated field-level risk scoring |
-| 🌿 **Pakistan Green Taxonomy** | Science-based classification, anti-greenwashing | Objective land-use & crop classification |
-| 🌡️ **Climate Risk Management Framework** | Climate risk integration, time-bound plans | Multi-year climate + NDVI baselines |
-| 📊 **Climate Stress Testing Guidelines** | Physical & transition risk scenarios | Field-level exposure signals |
+Auto-detection of open pasture vs. built-up shed vs. mixed farm
 
----
+Fly-to animations, region search, side-by-side farm comparison
 
-## ✨ Core Capabilities
+Save Site modal after drawing (Farm Name, Herd Type, Country/Currency, optional count & milk volume)
 
-### 🛰️ Satellite Field Mapping
-- Interactive Mapbox GL satellite map with polygon drawing
-- Live NDVI overlay from Google Earth Engine
-- Auto-detection of rural vs. urban regions
-- Fly-to animations, region search, side-by-side field comparison
+🐄 Multi-Layer Herd Count & Verification (The Moat)
+No single satellite counts every animal globally — StockSense fuses five layers:
 
-### 🌿 Vegetation Health (Sentinel-2 NDVI @ 10m)
+Layer	Global Source	What it gives	Smallholder	Commercial
+Baseline	FAO GLW4 (1 km)	Regional density & plausibility bounds	✅ Always	✅ Always
+Identity	LITS / ICAR ADE / national registries	Registered animals, species, vet history	✅ Where available	✅ Strong
+Satellite	VHR (0.3 m) deep-learning CSR models	Direct count in open pasture + occlusion scaling	⚠️ Proxy + field check	✅ Direct count
+Capacity	Shed footprint + space-per-animal standard	Upper bound on plausible herd size	✅ Works	✅ Works
+Value chain / IoT	Milk-cooperative ledgers / wearables	Herd-size proxy via daily milk volume	✅ Common	✅ API
+Deterministic count formula:
 
-```
+Registered count = baseline
+
+Milk volume ÷ species yield per animal = operational count estimate
+
+Shed footprint ÷ space standard = capacity upper bound
+
+VHR / field CV count = ground-truth correction
+
+Mismatch beyond threshold → flag for manual review / fraud check
+
+🌿 Fodder & Feed Security (Sentinel-2 NDVI @ 10m)
+text
 NDVI = (NIR − Red) / (NIR + Red)
-```
+NDVI	Fodder / Grazing Meaning	Status
+< 0.2	Bare soil / no grazing / critical feed deficit	🔴
+0.2 – 0.4	Stressed / sparse pasture	🟠
+0.4 – 0.6	Moderate fodder / crop-residue mix	🟡
+> 0.6	Dense fodder / healthy grazing	🟢
+🌡️ Heat Stress & Climate Risk (LST + THI + CHIRPS)
+Land Surface Temperature anomaly → thermal stress proxy
 
-| NDVI | Meaning | Status |
-|-----:|---------|:------:|
-| `< 0.2` | Bare soil / critical | 🔴 |
-| `0.2 – 0.4` | Stressed | 🟠 |
-| `0.4 – 0.6` | Moderate | 🟡 |
-| `> 0.6` | Healthy | 🟢 |
+Temperature-Humidity Index (THI) → milk-yield drop & mortality risk
 
-### 🪱 Soil Science (ISRIC SoilGrids, 250m)
-Full pedological profile — pH, organic carbon, total nitrogen, CEC, bulk density, sand/silt/clay texture, field capacity, and wilting point — visualized for underwriting.
+CHIRPS rainfall/flood + SRTM elevation → flood & drought exposure
 
-### 🏞️ Land Use + Suitability
-ESA WorldCover 10m classification plus a 6-axis suitability radar: soil, water, climate, topography, drainage, nutrients.
+Water-body proximity → drinking/cooling water security
 
-### 🤖 Guarded Crop Planning
-- **Deterministic engine** — **171 crop profiles** across 12 categories scored instantly against the field's signals.
-- **Gemini 2.5 Pro planner** — zone allocation, intercropping, rotation, and expert tips, constrained by Tier-1 rules.
-- **Visual plan** — every crop is a dot on the real field; trees get bigger dots; filter by crop.
+🏚️ Infrastructure & Capacity Verification
+Shed/barn rooftop and footprint segmentation
 
-### 🛡️ Smart Edge-Case Detection
-We don't plan crops on a lake. Or a glacier.
+Space-per-animal standard → maximum plausible herd size
 
-| Blocked when | Threshold |
-|--------------|-----------|
-| 🌊 Water bodies | ≥ 80% water (WorldCover) |
-| 🏜️ Extreme aridity | < 50 mm annual rain (CHIRPS) |
-| ❄️ Polar | > 66° latitude |
-| ⛰️ High altitude | > 5,000 m elevation |
-| 🏙️ Urban | ≥ 30% built-up → switches to urban mode |
+Road/market access + milk-collection route viability
 
----
+🥛 Repayment Capacity & Alternative Credit
+Milk volume → herd size → monthly cash-flow proxy
 
-## 🧰 Tech Stack
+Vet / vaccination history → mortality risk reduction
 
-| Layer | Tech | Why |
-|------|------|-----|
-| 🖥️ **Frontend** | React 18 · TypeScript 5 · Vite 5 | Type-safe and fast |
-| 🎨 **UI** | Tailwind CSS 3 · shadcn/ui · Radix | Beautiful + accessible |
-| 🗺️ **Mapping** | Mapbox GL JS 3 | Smooth satellite rendering |
-| 📊 **Charts** | Recharts | NDVI, climate, soil, suitability visuals |
-| 🔄 **State** | TanStack React Query 5 | Smart caching, offline-friendly |
-| ⚡ **Backend** | Supabase Edge Functions (Deno) | Serverless, low latency |
-| 🛰️ **Satellite** | Google Earth Engine | Sentinel-2 · ESA WorldCover · SRTM · CHIRPS |
-| 🤖 **AI** | Gemini 2.5 Pro | Guarded, context-aware crop planning |
-| 🌦️ **Weather** | Open-Meteo | Forecast + 1-year archive + air quality |
-| 🪱 **Soil** | ISRIC SoilGrids | Global soil @ 250m |
-| 📄 **Export** | jsPDF | One-click audit-ready PDF |
+Utility / mobile-money records → alternative creditworthiness
 
----
+🤖 Guarded Herd Planning (Groq llama-3.3-70b-versatile)
+Deterministic engine — 150+ livestock/dairy profiles (cattle, buffalo, goats, sheep, camels, mixed) scored instantly
 
-## 📁 Project Structure
+Groq planner — herd plan, pen/species allocation, climate advisories, covenants, expert tips, constrained by Tier-1 rules
 
-```
-AgriSense/
+Visual plan — realistic animal silhouettes inside pens on the real satellite map; filter by species; hover for LSU & stocking density
+
+Guardrails — Groq never invents counts, yields, loan amounts, rates, or species outside the approved set
+
+🛡️ Smart Edge-Case Detection
+We don't underwrite cattle on a lake. Or a glacier. Or an empty city plot.
+
+Blocked / Flagged When	Threshold
+🌊 Water bodies	≥ 80% water in polygon
+🏜️ Extreme aridity	< 50 mm annual rain and no water source
+❄️ Polar regions	> 66° latitude
+⛰️ High altitude	> 4,500–5,000 m elevation
+🏙️ Urban core	≥ 30% built-up with no shed/pasture
+🐄 Implausible density	Count exceeds shed/pasture capacity upper bound
+📉 Data mismatch	Registry vs. milk proxy vs. satellite count diverge beyond tolerance
+🧰 Tech Stack
+Layer	Tech	Why
+🖥️ Frontend	React 18 · TypeScript 5 · Vite 5	Type-safe and fast
+🎨 UI	Tailwind CSS 3 · shadcn/ui · Radix	Beautiful + accessible dark SaaS
+🗺️ Mapping	Mapbox GL JS 3	Global satellite rendering + polygon drawing
+📊 Charts	Recharts	NDVI, rainfall, heat-stress, suitability visuals
+🔄 State	TanStack React Query 5	Smart caching, offline-friendly
+⚡ Backend	Supabase Edge Functions (Deno)	Serverless, low latency
+🛰️ Satellite	Google Earth Engine	Sentinel-2 · SRTM · CHIRPS · VHR
+🌍 Baseline	FAO GLW4	Global 1 km livestock density
+🆔 Identity	LITS / ICAR ADE / national registries	Interoperable animal traceability
+🤖 AI	Groq API · llama-3.3-70b-versatile	Guarded, low-latency, JSON-mode planning
+🌦️ Weather	Open-Meteo	Forecast + archive + air quality
+📄 Export	jsPDF	One-click audit-ready PDF
+📁 Project Structure
+text
+StockSense/
 ├── 🖥️ src/
-│   ├── components/        # MapView · FieldDetailView · CropPlanningSection · WeatherView
+│   ├── components/        # MapView · FarmDetailView · HerdPlanningSection · ClimateRiskView
 │   │   └── ui/            # shadcn/ui primitives
-│   ├── data/              # 171 crop profiles · field types
+│   ├── data/              # 150+ livestock profiles · species yield curves · space standards
 │   ├── hooks/             # mobile · swipe · toast
-│   ├── lib/               # language · backend callers · cache
+│   ├── lib/               # herd fusion · backend callers · cache · guardrails
 │   ├── pages/             # Index · NotFound
 │   └── integrations/      # supabase client
 ├── ⚡ supabase/functions/ # 11 Deno edge functions
-├── 🌐 api/                # serverless API endpoints
+├── 🌐 api/                # global data adapters (GLW4 · LITS · ICAR · Open-Meteo)
 ├── 🎨 public/             # logo · favicons · demo screenshots
 └── 🗄️ supabase/migrations/# database schema
-```
-
----
-
-## 🚀 Getting Started
-
-### 1️⃣ Clone & install
-
-```bash
-git clone https://github.com/agrisense-dev/AgriSense.git
-cd AgriSense
+🚀 Getting Started
+1️⃣ Clone & install
+bash
+git clone https://github.com/your-org/StockSense.git
+cd StockSense
 npm install
-```
-
-### 2️⃣ Configure secrets
-
-```env
-MAPBOX_TOKEN=               # Mapbox map + geocoding
+2️⃣ Configure secrets
+env
+MAPBOX_TOKEN=               # Mapbox map + global geocoding
 GEE_SERVICE_ACCOUNT_JSON=   # Google Earth Engine service-account key
 GEE_PROJECT_ID=             # GCP project with Earth Engine enabled
-GEMINI_API_KEY=             # Gemini 2.5 Pro
-```
+GROQ_API_KEY=               # Groq API key
+GROQ_MODEL=llama-3.3-70b-versatile
+SUPABASE_URL=               # Supabase project URL
+SUPABASE_ANON_KEY=          # Supabase anon key
+🆓 FAO GLW4, Open-Meteo, and open LITS / ICAR ADE registries are free/public — no paid license needed for baseline coverage.
 
-> 🆓 **Open-Meteo** and **ISRIC SoilGrids** are free public APIs — no key needed.
-
-### 3️⃣ Run
-
-```bash
+3️⃣ Run
+bash
 npm run dev                # frontend
 supabase functions serve   # edge functions
-```
+Open http://localhost:5173 → draw a farm polygon anywhere on Earth → save → get your livestock credit intelligence package.
 
-Open `http://localhost:5173` → draw a field → get your credit intelligence package.
+🌱 Impact — Green Finance Meets the Earth
+UN SDG	How StockSense helps
+🎯 SDG 1 — No Poverty	Unlocks collateral-free credit for smallholder livestock keepers
+🍖 SDG 2 — Zero Hunger	Better herd management, feed security, and milk/meat productivity
+🌍 SDG 13 — Climate Action	Heat-stress and flood risk integrated into lending decisions
+♻️ SDG 12 — Responsible Production	Right stocking density, better animal welfare, less waste
+🏦 SDG 8 — Decent Work & Growth	Formalizes rural livestock finance and value-chain inclusion
+StockSense directs capital toward genuinely sustainable livestock systems — and gives lenders the proof to back it.
 
----
+🏆 GDG DevFest Kolachi in Pakistan, Karachi
+StockSense is an enterprise credit-decisioning engine for commercial banks, microfinance banks, and livestock lenders globally, directly fulfilling two core missions:
 
-## 🌱 Impact — Green Finance Meets the Earth
+Mission	How StockSense delivers
+🔮 Climate Finance Predictor	Forecasts climate-linked financial outcomes — herd mortality risk (−12%), milk yield uplift (+18%), heat/flood exposure — for livestock loan portfolios
+🟢 Green Investment Intelligence	Automated scoring against global green taxonomies and climate-risk frameworks with audit-ready evidence
+Institutional integration workflow:
 
-| UN SDG | How AgriSense helps |
-|--------|---------------------|
-| 🎯 **SDG 2** — Zero Hunger | Higher yields through rules-validated crop choices |
-| 💧 **SDG 6** — Clean Water | 26% water savings in the sample plan |
-| 🌍 **SDG 13** — Climate Action | Climate-resilient rotation planning |
-| 🌾 **SDG 12** — Responsible Production | Right crop, right place — fewer inputs, less waste |
 
-AgriSense directs capital toward genuinely sustainable agriculture — and gives lenders the proof to back it.
 
----
 
-## 🏆 GDG DevFest Kolachi in Pakistan, Karachi
 
-AgriSense is an **enterprise credit-decisioning engine** for commercial banks and micro-lenders, directly fulfilling two core missions:
-
-| Mission | How AgriSense delivers |
-|---|---|
-| 🔮 **Climate Finance Predictor** | Forecasts climate-linked financial outcomes — projected farm net revenue (**+24%**) and water conservation (**26%**) — for agricultural loan portfolios |
-| 🟢 **Green Investment Intelligence** | An automated scoring engine that evaluates sustainable investment against the **Pakistan Green Taxonomy** and generates populated **SBP ESRM ESDD** assessments |
-
-**Institutional integration workflow:**
-
-```mermaid
-flowchart LR
-    S1["1️⃣ Field agent draws<br/>farm polygon on mobile"]
-    S2["2️⃣ AgriSense queries<br/>GEE · SoilGrids · Open-Meteo"]
-    S3["3️⃣ Rules + Gemini<br/>produce credit score + ESRM"]
-    S4["4️⃣ Bank sanctions<br/>de-risked green loan"]
-
-    S1 --> S2 --> S3 --> S4
-
-    style S1 fill:#E8F5E9,stroke:#6FC78F,color:#1C2A24
-    style S2 fill:#F1F8E9,stroke:#A8E063,color:#1C2A24
-    style S3 fill:#A8E063,stroke:#1C2A24,color:#1C2A24
-    style S4 fill:#6FC78F,stroke:#1C2A24,color:#1C2A24
-```
-
-### 🗺️ Operational Roadmap
-
-| Phase | Window | Milestone |
-|:-----:|:------:|-----------|
-| **1** | Months 1–6 | Pilot API integration with partner microfinance banks across smallholder farms in Punjab & Sindh |
-| **2** | Months 7–12 | Climate Stress Testing API — portfolio-level physical flood & drought simulations |
-| **3** | Months 13–24 | National scale-up across the microfinance sector's agricultural portfolio |
-
----
-
-## 📜 License
-
-[MIT](AgriSense-Main/LICENSE) — free to use, learn from, and build on.
+🗺️ Operational Roadmap
+Phase	Window	Milestone
+1	Months 1–3	Global prototype: GLW4 + Sentinel-2 + open LITS/ICAR adapters + deterministic rules engine
+2	Months 4–6	Pilot with dairy cooperatives & MFBs using milk-record herd proxies (Pakistan & East Africa)
+3	Months 7–12	VHR satellite counting integration + IoT collar/API partners + bank LOS integration
+4	Months 13–24	Multi-country expansion (South Asia, Africa, Latin America) + portfolio climate stress-testing API
+📜 License
+MIT — free to use, learn from, and build on.
 
 <div align="center">
+StockSense — because every livestock loan deserves proof, not a guess. 🐄
 
-**AgriSense** — because every green loan deserves proof, not a guess. 🌾
+<sub>Satellite telemetry · 5-layer herd fusion · Guarded Groq AI · Built for Global Green FinTech.</sub>
 
-<sub>Satellite telemetry · Deterministic agronomy · Guarded AI · Built for Green FinTech.</sub>
-
-</div>
+</div> ```
